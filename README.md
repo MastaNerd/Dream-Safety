@@ -16,10 +16,13 @@ YouTube fallback: replace the paragraph with
 
 <h3 align="center">Dream Safety Intro Video</h3>
 
-<p align="center">
-  <video src="media/DreamSafetyIntroVideo.mp4" width="700" controls>
-  </video>
-</p>
+
+https://github.com/user-attachments/assets/eee57058-c87d-47b8-a93d-b32acf9f119b
+
+
+
+
+
 
 Detects a handgun on a live camera feed and shows the alert, with a floor-plan location, on a dashboard.
 
