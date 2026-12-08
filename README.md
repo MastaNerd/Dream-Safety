@@ -15,8 +15,13 @@ YouTube fallback: replace the paragraph with
 -->
 
 <p align="center">
-  <strong>Intro video.</strong><br>
-  <a href="https://youtu.be/W86JXpoi5Pk">Watch the Dream Safety intro video</a>
+  <strong>Intro video.</strong>
+</p>
+
+<p align="center">
+  <a href="https://youtu.be/W86JXpoi5Pk">
+    <img src="https://img.youtube.com/vi/W86JXpoi5Pk/maxresdefault.jpg" alt="Dream Safety Intro Video" width="700">
+  </a>
 </p>
 
 Detects a handgun on a live camera feed and shows the alert, with a floor-plan location, on a dashboard.
@@ -43,16 +48,17 @@ An operator watches one dashboard.
 
 ## Demo
 
-<!--
-Product demo. Drag ModelDemo(1).mp4 onto the paragraph below in GitHub's README editor.
-GitHub inserts a player. Do not commit the mp4.
-YouTube fallback:
-[![Dream Safety demo](https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
--->
+<p align="center">
+  <strong>Demo video.</strong>
+</p>
 
-> **Product demo.** Drag `ModelDemo(1).mp4` onto this line in GitHub's README editor. GitHub will drop a player here.
-
-Screenshots of the dashboard are not in the repo yet. Add these under `docs/` and drop the same files into this section:
+<p align="center">
+  <a href="https://drive.google.com/file/d/1B4xUHaMdPBYKrQgGR9Bs3U0JatCGz-DF/view">
+    <img src="https://drive.google.com/thumbnail?id=1B4xUHaMdPBYKrQgGR9Bs3U0JatCGz-DF&sz=w1000"
+         alt="Dream Safety Demo Video"
+         width="700">
+  </a>
+</p>
 
 1. `docs/dashboard-overview.png` — the main dashboard
 2. `docs/dashboard-alert.png` — an alert on the floor plan
