@@ -26,11 +26,12 @@ out/
 datasets/
 runs/
 
-# Video. The intro and demo are embedded from GitHub's README editor or YouTube.
+# Other video stays out of git. The intro and demo live in media/.
 *.mp4
 *.mov
 *.avi
 *.mkv
+!media/*.mp4
 
 # Local tool settings and OS files
 .DS_Store
