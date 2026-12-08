@@ -14,14 +14,11 @@ YouTube fallback: replace the paragraph with
 [![Dream Safety intro](https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
 -->
 
-<p align="center">
-  <strong>Intro video.</strong>
-</p>
+<h3 align="center">Dream Safety Intro Video</h3>
 
 <p align="center">
-  <a href="https://youtu.be/W86JXpoi5Pk">
-    <img src="https://img.youtube.com/vi/W86JXpoi5Pk/maxresdefault.jpg" alt="Dream Safety Intro Video" width="700">
-  </a>
+  <video src="media/DreamSafetyIntroVideo.mp4" width="700" controls>
+  </video>
 </p>
 
 Detects a handgun on a live camera feed and shows the alert, with a floor-plan location, on a dashboard.
@@ -48,16 +45,11 @@ An operator watches one dashboard.
 
 ## Demo
 
-<p align="center">
-  <strong>Demo video.</strong>
-</p>
+<h3 align="center">Dream Safety Demo Video</h3>
 
 <p align="center">
-  <a href="https://drive.google.com/file/d/1B4xUHaMdPBYKrQgGR9Bs3U0JatCGz-DF/view">
-    <img src="https://drive.google.com/thumbnail?id=1B4xUHaMdPBYKrQgGR9Bs3U0JatCGz-DF&sz=w1000"
-         alt="Dream Safety Demo Video"
-         width="700">
-  </a>
+  <video src="media/ModelDemo(1).mp4" width="700" controls>
+  </video>
 </p>
 
 1. `docs/dashboard-overview.png` — the main dashboard
