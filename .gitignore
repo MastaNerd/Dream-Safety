@@ -1,0 +1,40 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Node
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+
+# Model weights and training output
+*.pt
+*.onnx
+*.pth
+*.weights
+datasets/
+runs/
+
+# Video. The intro and demo are embedded from GitHub's README editor or YouTube.
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Local tool settings and OS files
+.DS_Store
+Ultralytics/
+
+# Previous git history. Do not copy this into a new repo.
+.git_backup/
