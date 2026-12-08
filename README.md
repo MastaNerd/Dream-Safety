@@ -50,10 +50,11 @@ An operator watches one dashboard.
 
 <h3 align="center">Dream Safety Demo Video</h3>
 
-<p align="center">
-  <video src="media/ModelDemo(1).mp4" width="700" controls>
-  </video>
-</p>
+
+
+https://github.com/user-attachments/assets/eba3db92-bf9d-476e-acda-cec9624e0601
+
+
 
 1. `docs/dashboard-overview.png` — the main dashboard
 2. `docs/dashboard-alert.png` — an alert on the floor plan
