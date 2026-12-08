@@ -15,7 +15,8 @@ YouTube fallback: replace the paragraph with
 -->
 
 <p align="center">
-  <strong>Intro video.</strong> Drag <code>DreamSafetyIntroVideo.mp4</code> onto this line in GitHub's README editor. GitHub will drop a player here.
+  <strong>Intro video.</strong><br>
+  <a href="https://youtu.be/W86JXpoi5Pk">Watch the Dream Safety intro video</a>
 </p>
 
 Detects a handgun on a live camera feed and shows the alert, with a floor-plan location, on a dashboard.
